@@ -16,6 +16,8 @@ Places:
 + Watch Hill
 + Wickford
 + RI Bike Paths
++ Arcade
++ Forts
 
 Activities:
 + kayak the entire state
